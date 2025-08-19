@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-dotenv
+httpx
+pydantic
+apscheduler
+openai
+chromadb
+SQLAlchemy
+psycopg2-binary
+redis
+pgvector

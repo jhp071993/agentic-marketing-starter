@@ -1,0 +1,20 @@
+{
+  "campaign_id": "launch-001",
+  "channel_variants": {
+    "x": {
+      "text": "Fast, low-fee <COIN>. Learn more \u2192 https://yourdomain/docs"
+    },
+    "telegram": {
+      "text": "Roadmap AMA soon \u2192 https://yourdomain/docs"
+    }
+  },
+  "assets": [
+    {
+      "type": "image",
+      "prompt": "fee compare"
+    }
+  ],
+  "schedule": {
+    "start": "2025-08-18T14:00:00Z"
+  }
+}
